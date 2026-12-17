@@ -61,12 +61,12 @@ footer a:hover{color:inherit;background:var(--accent)}
 
   .brand{font-size:1.35rem}
 }
-/* Each verb takes a two-second turn, with a short crossfade. */
+/* Each verb takes a 1.5-second turn, with a short crossfade. */
 
 .hero .title p{font-size:clamp(1.5rem,2.45vw,2.85rem);max-width:34em;text-wrap:balance}
-.hero b{animation:highlight-verb 6s ease-in-out infinite}
-.hero b:nth-of-type(2){animation-delay:-4s}
-.hero b:nth-of-type(3){animation-delay:-2s}
+.hero b{animation:highlight-verb 4.5s ease-in-out infinite}
+.hero b:nth-of-type(2){animation-delay:-3s}
+.hero b:nth-of-type(3){animation-delay:-1.5s}
 @keyframes highlight-verb{
   0%,27%,100%{color:var(--accent)}
   33.333%,93.667%{color:inherit}
@@ -81,6 +81,11 @@ footer a:hover{color:inherit;background:var(--accent)}
 }
 
 .organizer-groups{display:grid;gap:2rem}
+.supporter-logo{
+  display:block;
+  width:min(100%,25rem);
+  height:auto;
+}
 #confirmed-speakers h3,.organizer-groups h3{margin:0 0 .5rem;font-size:clamp(1.35rem,2vw,2.5rem);letter-spacing:-.04em}
 @media(max-width:480px){
   nav{flex-wrap:wrap;justify-content:flex-start;gap:.8rem 1.25rem}
