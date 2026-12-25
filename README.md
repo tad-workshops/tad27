@@ -1,4 +1,4 @@
-# TAD 2027
+# TADMat 2027
 
 Thinking, Acting, and Discovering
 An Online Workshop on Generative and Embodied Intelligence for Materials
